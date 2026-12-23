@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "provecart-precheck",
+  "displayName": "ProveCart Precheck",
+  "version": "1.0.0",
+  "description": "Verify user-authorized proposed carts, bookings, reservations, digital-service charges, and invoices against confirmed requirements before payment.",
+  "logo": "logo.png",
+  "suggestedPrompts": [
+    "Verify a fictional cart against confirmed buyer requirements before payment.",
+    "Check a proposed booking for changes to dates or total price.",
+    "Verify an authorized invoice against its agreed terms."
+  ],
+  "disabled": true,
+  "author": {
+    "name": "ProveCart",
+    "url": "https://provecart.com"
+  },
+  "homepage": "https://provecart.com/mcp",
+  "repository": "https://github.com/provecart/provecart-antigravity-plugin",
+  "license": "MIT-0",
+  "keywords": [
+    "provecart",
+    "transaction verification",
+    "agent commerce",
+    "purchase safety"
+  ]
+}
