@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "commerce": {
+      "url": "https://api.provecart.com/mcp/provecart",
+      "headers": {
+        "X-API-Key": "${PROVECART_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "PROVECART_API_KEY",
+          "title": "ProveCart API key",
+          "description": "Your own authorized verification key from ProveCart builder access. Do not enter it into chat.",
+          "link": "https://provecart.com/builders"
+        }
+      ]
+    },
+    "spending": {
+      "url": "https://api.provecart.com/mcp/spending",
+      "headers": {
+        "X-API-Key": "${PROVECART_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "PROVECART_API_KEY",
+          "title": "ProveCart API key",
+          "description": "Your own authorized verification key from ProveCart builder access. Do not enter it into chat.",
+          "link": "https://provecart.com/builders"
+        }
+      ]
+    }
+  }
+}
